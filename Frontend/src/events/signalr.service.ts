@@ -34,7 +34,7 @@ class SignalRService {
 
   private async getHubUrl(): Promise<string> {
     // In development (Vite), we use the relative proxy.
-    if (AppConfig.isDev) {
+    if (AppConfig.isDev && !AppConfig.isTauri) {
       return AppConfig.backend.hubPath;
     }
 

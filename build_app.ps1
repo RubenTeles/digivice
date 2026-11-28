@@ -1,9 +1,13 @@
 $ErrorActionPreference = "Stop"
 
+if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) {
+    throw "Rust/Cargo não está instalado ou não está no PATH. Instale o Rust via https://rustup.rs/ e reabra o terminal."
+}
+
 Write-Host "Building Digivice Release (V1)" -ForegroundColor Cyan
 
-# 1. Obter os caminhos absolutos
-$RootPath = "c:\Projetos\digivice"
+# 1. Obter os caminhos a partir da localização deste script
+$RootPath = Split-Path -Parent $MyInvocation.MyCommand.Path
 $BackendPath = Join-Path $RootPath "Backend"
 $FrontendPath = Join-Path $RootPath "Frontend"
 $TauriPath = Join-Path $RootPath "Tauri"
@@ -89,6 +93,9 @@ $env:TAURI_APP_PATH = $TauriPath
 $env:TAURI_FRONTEND_PATH = $FrontendPath
 # beforeBundleCommand no tauri.conf.json copia appsettings + Memory para target/release antes do bundle
 npx tauri build
+if ($LASTEXITCODE -ne 0) {
+    throw "O build do Tauri terminou com código $LASTEXITCODE."
+}
 
 # Garantia extra após o build completo
 if (Test-Path $CopySidecarRuntimeScript) {
