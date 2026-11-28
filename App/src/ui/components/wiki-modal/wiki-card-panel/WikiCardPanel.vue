@@ -25,6 +25,7 @@ const mainQuest = computed(() => {
 const viewModel = computed(() => {
   return WikiCardPanelPresenter.getViewModel(props.cardId);
 });
+const quantityOwned = computed(() => gameState.value.cardInventory.cards[props.cardId] ?? 0);
 
 const handleOpenDrop = (dropKey: string): void => {
   emit("open-drop", { dropId: dropKey, dropType: "booster" });
@@ -37,7 +38,7 @@ const handleOpenCardShop = (cardShopId: string): void => {
 
 <template>
   <div class="p-4 flex flex-col gap-4 h-full min-h-0 overflow-hidden">
-    <WikiCardDetails v-if="viewModel !== null" :card="viewModel.card" />
+    <WikiCardDetails v-if="viewModel !== null" :card="viewModel.card" :quantity-owned="quantityOwned" />
     <div v-if="viewModel !== null" class="flex gap-4 shrink-0 w-full">
       <WikiCardBoosters :booster-ids="viewModel.boosters" @open-drop="handleOpenDrop" />
       <WikiCardShops

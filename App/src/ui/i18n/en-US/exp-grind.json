@@ -1,0 +1,64 @@
+{
+  "expGrind": {
+    "category": {
+      "monsters": "Wild Digimon",
+      "npcs": "Tamer battles",
+      "dna": "DNA Digimon"
+    },
+    "battlesAvailable": "Available battles",
+    "battlesUpcoming": "Upcoming battles",
+    "allBattleTypes": "All battle types",
+    "digimonBattles": "Digimon battles",
+    "cardBattles": "Card battles",
+    "allBattleMaps": "All locations",
+    "visitedOnly": "Visited locations",
+    "allStatuses": "All statuses",
+    "character": "Opponent",
+    "battle": "Battle",
+    "requirements": "Requirements",
+    "partner": "Partner / DRI agent",
+    "statusLabel": "Status",
+    "charisma": "Charisma",
+    "tier": "Tier {tier}",
+    "partyLevelRange": "Party level {min}–{max}",
+    "source": {
+      "tamer": "Tamer",
+      "npc": "Story NPC"
+    },
+    "trophy": {
+      "asukaTrophy": "Asuka Trophy",
+      "sunTrophy": "Sun Trophy"
+    },
+    "status": {
+      "available": "Available",
+      "charismaExceeded": "Charisma exceeded",
+      "missingCharisma": "Need more charisma",
+      "missingTrophy": "Requirement missing",
+      "locked": "Locked",
+      "defeated": "Defeated"
+    },
+    "title": "EXP farming",
+    "results": "enemies",
+    "search": "Search Digimon or map...",
+    "current": "Current map",
+    "visited": "Visited maps ({count})",
+    "allMaps": "All maps",
+    "allSources": "All encounter types",
+    "walking": "Wild encounters",
+    "fishing": "Fishing",
+    "kickingTree": "Kicking trees",
+    "boss": "Bosses",
+    "seabed": "Seabed",
+    "visitedHelp": "Maps are added automatically as you explore.",
+    "clearVisited": "Clear visited maps",
+    "enemy": "Digimon",
+    "level": "Level",
+    "rewards": "Rewards",
+    "efficiency": "EXP efficiency",
+    "locations": "Locations",
+    "noResults": "No encounters match these filters.",
+    "expSort": "EXP",
+    "dvexpSort": "DVEXP",
+    "bitsSort": "BITS"
+  }
+}

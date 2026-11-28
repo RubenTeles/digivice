@@ -4,6 +4,10 @@
       "title": "Opa! Aconteceu algum problema durante o processo de leitura de memória...",
       "hint": "Seria muito gentil da sua parte se você mandasse um \"print\" dessa falha para o desenvolvedor :)",
       "codes": {
+        "tauri_required": {
+          "title": "Inicie o Digivice com Tauri",
+          "hint": "O leitor de memória só está disponível no aplicativo desktop. Na pasta App, execute `npm run tauri:dev` em vez de `npm run dev`."
+        },
         "process_not_found": {
           "title": "Seu DuckStation está aberto?",
           "hint": "O Digivice não conseguiu encontrar o emulador aberto. Verifique se o DuckStation está executando, e nas configurações de \"Depuração\", ative a opção \"Exportação de memória compartilhada\"."

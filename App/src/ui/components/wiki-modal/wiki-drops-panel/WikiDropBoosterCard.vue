@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { useI18n } from "vue-i18n";
 import { ImageCatalog } from "@/ui/catalogs/image.catalog";
 import type { WikiDropBoosterCardViewModel } from "@/presentation/viewmodels/wiki-modal/wiki-drop-booster-card.viewmodel";
+import { useGameState } from "@/ui/composables/use-game-state";
 
 const props = defineProps<{
   card: WikiDropBoosterCardViewModel;
@@ -13,6 +14,8 @@ const emit = defineEmits<{
 }>();
 
 const { t } = useI18n();
+const gameState = useGameState();
+const quantityOwned = computed(() => gameState.value.cardInventory.cards[props.card.cardId] ?? 0);
 
 const cardName = computed(() => {
   return t(props.card.nameKey);
@@ -42,5 +45,6 @@ const handleSelect = (): void => {
     <span class="w-full text-[8px] font-bold text-blue-200 leading-tight text-center line-clamp-2">
       {{ cardName }}
     </span>
+    <span v-if="quantityOwned > 0" class="text-[8px] text-cyan-200">{{ $t("cardAlbum.ownedCount", { count: quantityOwned }) }}</span>
   </button>
 </template>

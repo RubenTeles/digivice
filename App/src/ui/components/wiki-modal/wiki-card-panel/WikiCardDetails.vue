@@ -4,9 +4,12 @@ import { useI18n } from "vue-i18n";
 import { ImageCatalog } from "@/ui/catalogs/image.catalog";
 import type { CardViewModel } from "@/presentation/viewmodels/card/card.viewmodel";
 
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   card: CardViewModel;
-}>();
+  quantityOwned?: number;
+}>(), {
+  quantityOwned: 0,
+});
 
 const { t, te } = useI18n();
 
@@ -48,6 +51,7 @@ const cardNote = computed(() => {
     />
 
     <template v-if="isActionCard">
+      <p class="text-gray-100 uppercase font-bold">{{ $t("cardType.action") }}</p>
       <p v-if="cardNote !== ''" class="text-xs text-gray-400 italic">
         {{ cardNote }}
       </p>
@@ -60,5 +64,6 @@ const cardNote = computed(() => {
         {{ $t(`cardType.${card.type}`) }}
       </p>
     </template>
+    <p class="text-xs text-cyan-200">{{ $t("cardAlbum.ownedCount", { count: quantityOwned }) }}</p>
   </section>
 </template>

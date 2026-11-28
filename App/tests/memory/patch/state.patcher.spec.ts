@@ -79,6 +79,19 @@ describe("StatePatcher", () => {
       expect(target.player.mapVariant).toBe(2);
     });
 
+    it("should remove cards that are no longer in the inventory", () => {
+      const target = centralParkState();
+      target.cardInventory.cards["1000"] = 2;
+      const source = centralParkState();
+      source.cardInventory.cards["1000"] = 1;
+      delete source.cardInventory.cards["1023"];
+
+      new StatePatcher().patch(target, source);
+
+      expect(target.cardInventory.cards["1000"]).toBe(1);
+      expect(target.cardInventory.cards).not.toHaveProperty("1023");
+    });
+
     it("should assign the source enemy when an enemy appears", () => {
       const target = centralParkState();
       const source = centralParkState();

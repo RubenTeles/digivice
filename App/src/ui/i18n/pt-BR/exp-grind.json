@@ -1,0 +1,64 @@
+{
+  "expGrind": {
+    "category": {
+      "monsters": "Digimon selvagens",
+      "npcs": "Batalhas de treinadores",
+      "dna": "Digimon DNA"
+    },
+    "battlesAvailable": "Batalhas disponíveis",
+    "battlesUpcoming": "Próximas batalhas",
+    "allBattleTypes": "Todos os tipos",
+    "digimonBattles": "Batalhas Digimon",
+    "cardBattles": "Batalhas de cartas",
+    "allBattleMaps": "Todos os locais",
+    "visitedOnly": "Locais visitados",
+    "allStatuses": "Todos os status",
+    "character": "Oponente",
+    "battle": "Batalha",
+    "requirements": "Requisitos",
+    "partner": "Parceiro / agente DRI",
+    "statusLabel": "Status",
+    "charisma": "Carisma",
+    "tier": "Nível {tier}",
+    "partyLevelRange": "Nível do grupo {min}–{max}",
+    "source": {
+      "tamer": "Treinador",
+      "npc": "NPC da história"
+    },
+    "trophy": {
+      "asukaTrophy": "Troféu Asuka",
+      "sunTrophy": "Troféu do Sol"
+    },
+    "status": {
+      "available": "Disponível",
+      "charismaExceeded": "Carisma excedido",
+      "missingCharisma": "Precisa de mais carisma",
+      "missingTrophy": "Requisito pendente",
+      "locked": "Bloqueado",
+      "defeated": "Derrotado"
+    },
+    "title": "Farm de EXP",
+    "results": "inimigos",
+    "search": "Buscar Digimon ou mapa...",
+    "current": "Mapa atual",
+    "visited": "Mapas visitados ({count})",
+    "allMaps": "Todos os mapas",
+    "allSources": "Todos os encontros",
+    "walking": "Encontros selvagens",
+    "fishing": "Pesca",
+    "kickingTree": "Chutar árvores",
+    "boss": "Chefes",
+    "seabed": "Fundo do mar",
+    "visitedHelp": "Os mapas são adicionados automaticamente conforme você explora.",
+    "clearVisited": "Limpar mapas visitados",
+    "enemy": "Digimon",
+    "level": "Nível",
+    "rewards": "Recompensas",
+    "efficiency": "Eficiência de EXP",
+    "locations": "Locais",
+    "noResults": "Nenhum encontro corresponde aos filtros.",
+    "expSort": "EXP",
+    "dvexpSort": "DVEXP",
+    "bitsSort": "BITS"
+  }
+}
