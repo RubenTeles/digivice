@@ -4,6 +4,7 @@ import { useI18n } from "vue-i18n";
 import { ImageCatalog } from "@/ui/catalogs/image.catalog";
 import { CardRepository } from "@/presentation/repositories/card.repository";
 import type { WikiCardShopInventoryCardViewModel } from "@/presentation/viewmodels/wiki-modal/wiki-card-shop-inventory-card.viewmodel";
+import { useGameState } from "@/ui/composables/use-game-state";
 
 const props = defineProps<{
   card: WikiCardShopInventoryCardViewModel;
@@ -14,6 +15,8 @@ const emit = defineEmits<{
 }>();
 
 const { t } = useI18n();
+const gameState = useGameState();
+const quantityOwned = computed(() => gameState.value.cardInventory.cards[props.card.cardId] ?? 0);
 
 const cardName = computed(() => {
   return t(`card.${props.card.cardId}.name`);
@@ -49,5 +52,6 @@ const handleSelect = (): void => {
     <span class="w-full shrink-0 text-[8px] font-bold text-amber-400 leading-tight text-center">
       {{ card.price }} {{ $t("enemy.bits") }}
     </span>
+    <span v-if="quantityOwned > 0" class="text-[8px] text-cyan-200">{{ $t("cardAlbum.ownedCount", { count: quantityOwned }) }}</span>
   </button>
 </template>

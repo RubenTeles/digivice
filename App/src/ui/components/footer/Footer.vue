@@ -2,6 +2,8 @@
 import { computed, ref } from "vue";
 import LanguageSelector from "@/ui/components/footer/LanguageSelector.vue";
 import DnaDigievolutionsButton from "@/ui/components/footer/DnaDigievolutionsButton.vue";
+import CardAlbumButton from "@/ui/components/footer/CardAlbumButton.vue";
+import BestExpButton from "@/ui/components/footer/BestExpButton.vue";
 import SeabedButton from "@/ui/components/footer/SeabedButton.vue";
 import MobiusDesertButton from "@/ui/components/footer/MobiusDesertButton.vue";
 import BuyMeACoffeeButton from "@/ui/components/footer/BuyMeACoffeeButton.vue";
@@ -113,6 +115,19 @@ const groupPartyLevel = computed(() => {
       <div class="flex items-center gap-3 border-r border-blue-900 pr-3">
         <DnaDigievolutionsButton
           @show-tooltip="(event) => showTitleTooltip(event, t('dnaDigievolution.title'))"
+          @move-tooltip="moveTooltip"
+          @hide-tooltip="hideTooltip"
+        />
+      </div>
+
+      <div class="flex items-center gap-3 border-r border-blue-900 pr-3">
+        <CardAlbumButton
+          @show-tooltip="(event) => showTitleTooltip(event, t('cardAlbum.title'))"
+          @move-tooltip="moveTooltip"
+          @hide-tooltip="hideTooltip"
+        />
+        <BestExpButton
+          @show-tooltip="(event) => showTitleTooltip(event, t('expGrind.title'))"
           @move-tooltip="moveTooltip"
           @hide-tooltip="hideTooltip"
         />

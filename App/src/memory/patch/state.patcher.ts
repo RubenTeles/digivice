@@ -54,6 +54,13 @@ export class StatePatcher {
     }
 
     if (StatePatcher.isPlainObject(targetValue) && StatePatcher.isPlainObject(sourceValue)) {
+      if (path === "state.cardInventory.cards") {
+        for (const key of Object.keys(targetValue)) {
+          if (!(key in sourceValue)) {
+            delete targetValue[key];
+          }
+        }
+      }
       this.patchObject(targetValue, sourceValue, path);
       return;
     }

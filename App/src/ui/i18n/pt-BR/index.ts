@@ -52,6 +52,8 @@ import npc from "./npc.json";
 import tamer from "./tamer.json";
 import duelIsland from "./duel-island.json";
 import npcs from "./npcs.json";
+import cardAlbum from "./card-album.json";
+import expGrind from "./exp-grind.json";
 
 export default {
   ...seabed,
@@ -108,4 +110,6 @@ export default {
   ...tamer,
   ...duelIsland,
   ...npcs,
+  ...cardAlbum,
+  ...expGrind,
 };

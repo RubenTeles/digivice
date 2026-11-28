@@ -2,6 +2,7 @@ import AuctionAddressesJson from "@/data/memory-addresses/auction-addresses.json
 import DigimonBattleAddressesJson from "@/data/memory-addresses/battles/digimon-battle-addresses.json";
 import EnemyAddressesJson from "@/data/memory-addresses/battles/enemy-addresses.json";
 import CardBattleAddressesJson from "@/data/memory-addresses/card-battle-addresses.json";
+import CardInventoryAddressesJson from "@/data/memory-addresses/card-inventory-addresses.json";
 import ImportantItemsAddressesJson from "@/data/memory-addresses/important-items-addresses.json";
 import NpcAddressesJson from "@/data/memory-addresses/npc-addresses.json";
 import DigimonStatusAddressesJson from "@/data/memory-addresses/parties/digimon-status-addresses.json";
@@ -12,6 +13,7 @@ import PlayerAddressesJson from "@/data/memory-addresses/player-addresses.json";
 import MainQuestAddressesJson from "@/data/memory-addresses/quests/main-quest-addresses.json";
 import type { AuctionsAddresses } from "@/memory/addresses/auctions.addresses";
 import type { CardBattleAddresses } from "@/memory/addresses/card-battle.addresses";
+import type { CardInventoryAddresses } from "@/memory/addresses/card-inventory.addresses";
 import type { DigimonBattleAddresses } from "@/memory/addresses/digimon-battle.addresses";
 import type { EnemyAddresses } from "@/memory/addresses/enemy.addresses";
 import type { ImportantItemsAddresses } from "@/memory/addresses/important-items.addresses";
@@ -30,6 +32,7 @@ import type { PartyAddresses } from "@/memory/addresses/party.addresses";
 import type { PlayerAddresses } from "@/memory/addresses/player.addresses";
 import { AuctionsAddressesConverter } from "@/memory/converters/auctions-addresses.converter";
 import { CardBattleAddressesConverter } from "@/memory/converters/card-battle-addresses.converter";
+import { CardInventoryAddressesConverter } from "@/memory/converters/card-inventory-addresses.converter";
 import { DigimonBattleAddressesConverter } from "@/memory/converters/digimon-battle-addresses.converter";
 import { EnemyAddressesConverter } from "@/memory/converters/enemy-addresses.converter";
 import { ImportantItemsAddressesConverter } from "@/memory/converters/important-items-addresses.converter";
@@ -84,6 +87,7 @@ export class AddressesRepository {
   private static auctionsAddresses: AuctionsAddresses | null = null;
   private static npcsAddresses: NpcsAddresses | null = null;
   private static cardBattleAddresses: CardBattleAddresses | null = null;
+  private static cardInventoryAddresses: CardInventoryAddresses | null = null;
 
   private static load<T>(fileName: string, convert: () => T): T {
     try {
@@ -234,5 +238,12 @@ export class AddressesRepository {
       CardBattleAddressesConverter.convert(CardBattleAddressesJson),
     );
     return this.cardBattleAddresses;
+  }
+
+  public static getCardInventoryAddresses(): CardInventoryAddresses {
+    this.cardInventoryAddresses ??= this.load("card-inventory-addresses.json", () =>
+      CardInventoryAddressesConverter.convert(CardInventoryAddressesJson),
+    );
+    return this.cardInventoryAddresses;
   }
 }

@@ -1,0 +1,64 @@
+{
+  "expGrind": {
+    "category": {
+      "monsters": "Digimon salvajes",
+      "npcs": "Batallas de entrenadores",
+      "dna": "Digimon DNA"
+    },
+    "battlesAvailable": "Batallas disponibles",
+    "battlesUpcoming": "Próximas batallas",
+    "allBattleTypes": "Todos los tipos",
+    "digimonBattles": "Batallas Digimon",
+    "cardBattles": "Batallas de cartas",
+    "allBattleMaps": "Todas las ubicaciones",
+    "visitedOnly": "Ubicaciones visitadas",
+    "allStatuses": "Todos los estados",
+    "character": "Oponente",
+    "battle": "Batalla",
+    "requirements": "Requisitos",
+    "partner": "Compañero / agente DRI",
+    "statusLabel": "Estado",
+    "charisma": "Carisma",
+    "tier": "Nivel {tier}",
+    "partyLevelRange": "Nivel del grupo {min}–{max}",
+    "source": {
+      "tamer": "Entrenador",
+      "npc": "NPC de la historia"
+    },
+    "trophy": {
+      "asukaTrophy": "Trofeo Asuka",
+      "sunTrophy": "Trofeo del Sol"
+    },
+    "status": {
+      "available": "Disponible",
+      "charismaExceeded": "Carisma excedido",
+      "missingCharisma": "Necesita más carisma",
+      "missingTrophy": "Falta un requisito",
+      "locked": "Bloqueado",
+      "defeated": "Derrotado"
+    },
+    "title": "Farm de EXP",
+    "results": "enemigos",
+    "search": "Buscar Digimon o mapa...",
+    "current": "Mapa actual",
+    "visited": "Mapas visitados ({count})",
+    "allMaps": "Todos los mapas",
+    "allSources": "Todos los encuentros",
+    "walking": "Encuentros salvajes",
+    "fishing": "Pesca",
+    "kickingTree": "Patear árboles",
+    "boss": "Jefes",
+    "seabed": "Fondo marino",
+    "visitedHelp": "Los mapas se agregan automáticamente mientras exploras.",
+    "clearVisited": "Borrar mapas visitados",
+    "enemy": "Digimon",
+    "level": "Nivel",
+    "rewards": "Recompensas",
+    "efficiency": "Eficiencia de EXP",
+    "locations": "Ubicaciones",
+    "noResults": "Ningún encuentro coincide con los filtros.",
+    "expSort": "EXP",
+    "dvexpSort": "DVEXP",
+    "bitsSort": "BITS"
+  }
+}

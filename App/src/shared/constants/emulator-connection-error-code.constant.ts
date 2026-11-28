@@ -1,4 +1,5 @@
 export const EmulatorConnectionErrorCodes = {
+  TauriRequired: "tauri_required",
   ProcessNotFound: "process_not_found",
   MappingNotFound: "mapping_not_found",
   ConnectionFailed: "connection_failed",

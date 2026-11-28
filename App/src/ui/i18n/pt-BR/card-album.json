@@ -1,0 +1,12 @@
+{
+  "cardAlbum": {
+    "title": "Álbum de cartas",
+    "collected": "{owned} / {total} cartas únicas",
+    "copies": "{count} cópias",
+    "cards": "Cartas",
+    "boosters": "Conclusão dos boosters",
+    "boostersComplete": "{owned} / {total} boosters completos",
+    "complete": "Completo",
+    "ownedCount": "Possui: {count}"
+  }
+}

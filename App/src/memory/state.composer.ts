@@ -1,6 +1,7 @@
 import type { State } from "@/state/models";
 import { AuctionsProvider } from "@/memory/providers/auctions.provider";
 import { CardBattleProvider } from "@/memory/providers/card-battle.provider";
+import { CardInventoryProvider } from "@/memory/providers/card-inventory.provider";
 import { DigimonBattleProvider } from "@/memory/providers/digimon-battle.provider";
 import { ImportantItemsProvider } from "@/memory/providers/important-items.provider";
 import { JournalProvider } from "@/memory/providers/journal.provider";
@@ -19,6 +20,7 @@ export class StateComposer {
       party: PartyProvider.get(snapshot),
       digimonBattle: DigimonBattleProvider.get(snapshot),
       cardBattle: CardBattleProvider.get(snapshot),
+      cardInventory: CardInventoryProvider.get(snapshot),
       auctions: AuctionsProvider.get(snapshot),
       npcs: NpcsProvider.get(snapshot),
       journal: JournalProvider.get(snapshot),
